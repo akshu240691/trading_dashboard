@@ -2,7 +2,6 @@ import pandas as pd
 import altair as alt
 from scipy.optimize import newton
 import streamlit as st
-import numpy_financial as npf
 
 # -----------------------------
 # XIRR Calculation

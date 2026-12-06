@@ -39,6 +39,7 @@ if page == "🏠 Home":
     )
     st.info("➡️ Use the **📈 Strategies** section from the sidebar to explore strategies.")
 
+
 # --- STRATEGIES PAGE ---
 elif page == "📈 Strategies":
     st.header("📈 Available Backtesting Strategies")
